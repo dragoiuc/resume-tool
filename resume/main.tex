@@ -1,0 +1,404 @@
+%-------------------------
+% Resume in Latex
+% Author : Cristian Dragoiu
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10.5pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{tikz}
+\usepackage{textcomp}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    #1 \vspace{-2pt}
+  }
+}
+
+% Just in case someone needs a heading that does not need to be in a list
+\newcommand{\resumeHeading}[4]{
+    \begin{tabular*}{0.99\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\item\small{\textbf{#1}{: #2 \vspace{-2pt}}}\vspace{-4pt}}
+\newcommand{\resumeProjectHeading}[1]{\item\small{\textbf{#1}}\vspace{-3pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\fakeemdash}{\rule[0.5ex]{1em}{0.4pt}}
+\newcommand{\tikzemdash}{\tikz[baseline=-0.5ex]{\draw[line width=0.4pt] (0,0)--(1em,0);}}
+
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{\href{https://www.linkedin.com/in/cristian-dragoiu}{\Large Cristian Dragoiu}} & {\faIcon{envelope}}Email : \href{dragoiuc@umich.edu}{dragoiuc@umich.edu}\\
+  {\faLinkedin\href{https://www.linkedin.com/in/cristian-dragoiu}{\underline{Cristian Dragoiu}} {\space\space\space}       \hspace           
+  {\faIcon{passport}\href{https://www.linkedin.com/in/cristian-dragoiu}{{US Citizen}}}}  {\space\space\space}    &{\faIcon{mobile-alt}} Mobile : +248-981-9619\\
+\end{tabular*}
+
+
+%-----------EDUCATION-----------------
+\section{Education}
+  
+    \resumeSubheading
+      {University of Michigan College of Engineering}{Ann Arbor, MI}
+      {Computer Science and Engineering (BSE)}{Jan. 2024 — May. 2027}
+      
+      \vspace{5}
+      
+      {\textbf{Relevant Coursework:} \underbar{Computer Architecture}, \underbar{Advanced Compilers},   \underbar{Operating Systems}, \underbar{Data Structures and Algorithms}, Web System Design, Computer Security}
+
+      % \vspace{2}
+        
+
+        % \vspace{9}
+        
+    % \resumeSubheading
+    %   {University of Michigan — Flint} {Flint, MI} 
+    %   {BS \underbar{Computer Science}; GPA: 3.86} {Aug. 2022 — Dec. 2023}
+
+
+    % \vspace{100}
+
+\vspace{-4pt}
+      
+%-----------EXPERIENCE-----------------
+              % \vspace{8}
+\section{Experience}
+%Tutored students in core CS concepts like data structures (hash maps, BSTs, priority queues) and object-oriented programming, breaking down complex topics like inheritance and polymorphism into intuitive, digestible ideas.
+  % \resumeSubHeadingListStart
+
+  \resumeSubheading
+          {Jaseci Research Group}{Ann Arbor, MI}
+          {Undergraduate AI and Compilers Researcher}{June 2026 — Present}
+
+          \resumeItemListStart 
+          
+          \resumeItem{Extended the Jaseci compiler's \textbf{dependence analysis} to identify AI calls that could be batched while preserving dependencies between calls.}
+
+          \vspace{-4}
+          
+          \resumeItem{Contributed to a five-person team's batching optimization that achieved \textbf{2.28$\times$ baseline throughput}, reduced \textbf{latency by 15\%}, and lowered \textbf{token cost by 41\%}.}
+
+          \vspace{-4}
+          
+          \resumeItem{Investigating the feasibility of shipping a \textbf{lightweight AI model} that runs natively in Jac and identifying opportunities for \textbf{speculative execution} in the Jaseci compiler.}
+          
+          \resumeItemListEnd
+
+    \resumeSubheading
+        {University of Michigan}{Ann Arbor, MI}
+        {Software Engineering Grader (EECS 481)}{August 2026 — Present}
+
+          \resumeItemListStart 
+
+          \resumeItem{Responsible for evaluating assignments and exams for \textbf{124 software engineering students} as part of a 4-person grading team, assessing \textbf{mutation analysis, software testing, code review, and open-source engineering} across real-world software systems.}
+          
+          \resumeItemListEnd 
+        
+        % \vspace{-2pt}
+
+        % \resumeItemListStart
+
+        % \resumeItem{}
+        
+        % \resumeItemListEnd
+    
+    \resumeSubheading
+          {Super Lethal Games}{Ann Arbor, MI}
+          {Game Dev Intern}{June 2026 — Present}
+
+          \resumeItemListStart 
+
+          \vspace{-2}
+          
+          \resumeItem{Improved frame processing time by \textbf{85\%}, significantly improving runtime performance and gameplay responsiveness.}
+
+        \vspace{-2}
+          
+          \resumeItem{Fully wrote the \textbf{difficulty system}, implementing \textbf{six difficulties} with additional enemy mechanics and drops at higher difficulties, easy-to-tune parameters, fully integrated within the existing ecosystem.}
+
+        \vspace{-2}
+
+      \resumeItem{Designed and implemented \textbf{16 new in-game items}, binding their mechanics and interactions into existing gameplay systems.} 
+          
+          \resumeItemListEnd
+
+          % \vspace{10}
+    
+    %   \resumeSubheading
+    %   {Backend Web Developer}{Ann Arbor, MI}
+    %   {VOID Tech}{Sept. 2025 — Present}
+
+    %   \resumeItemListStart
+    %   \resumeItem{Worked cross functionally within a team of 5 programmers, 3 designers, and 1 product manager to design and write a backend for an online grocery store website for a small business in New York.}
+    %   \resumeItem{Integrated Stripe-based payment processing for a client-requested streaming platform.}
+    %   \resumeItem{Worked cross functionally with both product managers and designers via Agile.}
+    % \resumeItemListEnd
+
+
+      \vspace{-10pt}
+      
+      \resumeSubheading
+      {M-Fly - Aerospace Engineering Project Team}{Ann Arbor, MI}
+      {Computer Vision Developer}{Sept. 2025 —  May 2026}
+      
+       \resumeItemListStart
+       % \resumeItem{Worked in a 3-person subteam to rewrite our image stitcher for \textbf{multithreaded in-flight processing}, achieving a \textbf{230\% speedup} compared to the single-threaded approach.}
+
+       % \resumeItem{\textbf{Multithreaded} the image-stitching pipeline in a 3-person subteam, achieving a \textbf{230\% speedup} over the single-threaded implementation and enabling image processing while in flight.}
+
+      \resumeItem{Collaborated in a 5-person subteam to map autonomous drone footage into \textbf{real-world Cartesian coordinates} for image stitching and navigation.}
+
+      \vspace{-4}
+      
+      
+      
+      \resumeItem{Achieved a \textbf{230\% speedup} over the single-threaded implementation by rewriting our image stitcher for \textbf{multithreaded in-flight processing} within a 3-person subteam.}
+
+    \resumeItemListEnd
+
+    \vspace{-8pt}
+       
+       % Working on algorithms to more accurately detect objects read in from the Autonomous drone's camera.
+    
+      
+    %   \resumeSubheading
+    %   {Michigan Hackers}{Ann Arbor, MI}
+    %   {Developer}{Sept. 2025 — Dec. 2025}
+      
+    %   \resumeItemListStart
+    %   \resumeItem{Collaborative Playlist}
+    %     {Worked weekly in a six-person team to debug and improve a public Spotify playlist web app, enabling users to add songs to a shared real-time queue.}
+    %   \resumeItem{Playlist Merge Tool}
+    %     {Built a tool to combine individual Spotify playlists into a single merged playlist using the Spotify Web API.}
+    % \resumeItemListEnd
+
+      
+    %   \resumeSubheading
+    %   {Computer Science Tutor (C++)}{Flint, MI}
+    %   {CSC 175 at UM-Flint}{Oct. 2023 — Jan. 2024}
+    %                 % \vspace{2}
+    %   % \resumeItemListStart
+    %   %      \resumeItem{Tutoring Experience}
+    %   %     {Tutored students in core CS concepts like data structures (hash maps, BSTs, priority queues), and sorting algorithms like insertion sort, heap sort, and merge sort, in addition to graph algorithms like Kruskal's and Prim's. Assisted students with the debugging process for errors within their code.}
+    %   % \resumeItemListEnd
+
+    %   \vspace{4pt}
+
+    %   Asked by my professor after class to work as computer science tutor after watching me help students in class. Worked one-on-one and in groups on an as needed basis explaining core C++ syntax. 
+      
+      
+      
+      % \resumeSubheading
+      % {Skull Island Camp}{White Lake, MI}
+      % {Lifeguard}{June. 2019 — Aug. 2019}
+      %               % \vspace{2}
+      % \resumeItemListStart
+      %      \resumeItem{Lifeguard Experience}
+      %     {In 10th grade, I completed a CPR course and a Lifeguard course to work at Skull Island Camp. During my time at Skull Island Camp, I assisted children with injuries, worked with other lifeguards to establish a shift rotation for watching the water, monitored children's behavior, and helped clean the camp.}
+      % \resumeItemListEnd
+          
+            
+
+           %Start 07/08/2019
+           %End 09/12/2019
+            %Skull Island Camp
+            %Lifeguard
+            %8226 Highland Rd
+            %In 10th grade, I completed a CPR course and a Lifeguard course to work at Skull Island Camp. During my time at Skull Island Camp, I assisted children with injuries, worked with other lifeguards to establish a shift rotation for watching the water, monitored children's behavior, and helped clean the camp.
+
+
+            % Start 07/08/2020
+            % End 08/12/2020
+            %Sharaku
+            %Dishwasher
+            %6159 Haggerty Rd
+            %I was a dishwasher responsible for washing dirty dishes, putting clean dishes back, and cleaning bathrooms, the kitchen floor, and the dining room floor. I was allowed to watch and learn from the sushi and kitchen chefs, so I would quickly finish my work to learn before resuming my duties. I learned a few Japanese recipes, knife techniques, and how to cook the restaurant's sushi rice. I ended up leaving this job to focus on school.
+
+           
+      
+% --------Multiple Positions Heading------------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------------
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    % \resumeProjectHeading{DragoEngine}
+    %   \resumeItemListStart
+    %      \resumeItem{Built a \textbf{cross-platform 2D game engine in C++} over 12 weeks, supporting macOS, Linux, and Windows with SDL2-based windowing, rendering, input, audio, and UI systems.}
+    %     \resumeItem{Integrated \textbf{Box2D physics, Lua scripting via LuaBridge, Dear ImGui editor tooling, custom CMake builds, and autosave}, enabling gameplay logic, scenes, and actors to be modified without recompilation.}
+    %   \resumeItemListEnd
+    %   \vspace{6}
+
+
+      \resumeProjectHeading{Dual-Issue Processor (CPU)}
+        \resumeItemListStart
+    \vspace{-1}
+          \resumeItem{Worked on a 5-person team to build a \textbf{dual-issue processor in Verilog} with a micro-op queue that decouples the frontend from the backend, allowing ready micro-ops to issue out of order.}
+          \resumeItem{Integrated a \textbf{banked gshare branch predictor} and a fully parameterizable banked instruction cache supporting configurations from direct-mapped to fully associative.}
+    \resumeItemListEnd
+
+      \resumeProjectHeading{Matrix Multiplication Unit}
+    \resumeItemListStart
+      \resumeItem{Implemented a \textbf{$2 \times 2$ systolic array in Verilog} using the same multiply-and-accumulate \textbf{approach as Google's TPU}. Four processing elements compute partial sums in parallel as data flows through the array.}
+      \resumeItem{Ranked \textbf{24th in a class of over 115 students} for fastest time per matrix multiplication.}
+    \resumeItemListEnd
+    
+    \resumeProjectHeading{Multithreaded Network File Server}
+      \resumeItemListStart
+      \resumeItem{Handled \textbf{300+ concurrent client requests} over the network. Used \textbf{Boost reader--writer locks} on individual files and directories, allowing simultaneous reads and giving each write exclusive access.}
+      \resumeItem{Wrote new data blocks to disk before updating the file metadata that points to them, keeping the file system consistent if a crash interrupted an update.}
+      \resumeItemListEnd
+      
+    \resumeProjectHeading{Convolutional Neural Network}
+      \resumeItemListStart
+        \resumeItem{Optimized a digit-classification CNN written in \textbf{CUDA C++ from 13.5657s to 0.1760s}, achieving a \textbf{77$\times$ speedup / 98.7\% runtime reduction}.}
+        \resumeItem{Applied \textbf{shared memory, constant memory, memory coalescing, loop unrolling, and optimized forward-pass kernels} to accelerate GPU execution.}
+      \resumeItemListEnd
+
+      % \vspace{6}
+    % \resumeProjectHeading{Distributed MapReduce Framework}
+    %   \resumeItemListStart
+    %     \resumeItem{Built a \textbf{fault-tolerant MapReduce framework in Python} using a Manager--Worker architecture, TCP/UDP communication, distributed task scheduling, and streaming map/reduce execution.}
+    %     \resumeItem{Implemented \textbf{heartbeat-based worker failure detection and recovery}, allowing failed tasks to be detected and reassigned.}
+    %   \resumeItemListEnd
+    %   \vspace{6}
+
+    % \resumeProjectHeading{Instagram Clone}
+    %   \resumeItemListStart
+    %     \resumeItem{Built a full-stack social media application in a 3-person team, evolving its architecture from \textbf{Python/Jinja2 $\rightarrow$ Flask/SQLite $\rightarrow$ React} across three development iterations.}
+    %     \resumeItem{Implemented \textbf{authentication, CSRF protection, CRUD APIs, AWS deployment, pagination, infinite scroll, and real-time like/comment updates}.}
+    %   \resumeItemListEnd
+    %   \vspace{6}
+
+    % \resumeProjectHeading{MHacks 2025 — MetaPrompt}
+    %   \resumeItemListStart
+    %     \resumeItem{Shipped a \textbf{Chrome extension in 24 hours} with a 4-person team that converts highlighted webpage text into context-aware prompts for ChatGPT, Gemini, and Claude.}
+    %     \resumeItem{Built the \textbf{FastAPI/Python backend} for prompt generation and API routing and the \textbf{JavaScript frontend} for seamless in-browser interaction.}
+    %   \resumeItemListEnd
+
+    % \resumeProjectHeading{Search Engine}
+    %   \resumeItemListStart
+    %     \resumeItem{Built a scalable web search engine in a 3-person team, generating \textbf{segmented inverted indexes through a multi-stage MapReduce pipeline} with TF-IDF and document normalization.}
+    %     \resumeItem{Served \textbf{PageRank-weighted results through Flask REST APIs} and queried multiple index shards concurrently to retrieve and render top-ranked documents.}
+    %   \resumeItemListEnd
+    %   \vspace{6}
+
+
+  \resumeSubHeadingListEnd
+
+\vspace{-6pt}
+
+%--------PROGRAMMING SKILLS------------
+\section{Programming Skills}
+
+  \resumeSubHeadingListStart
+    \item{
+      \textbf{Languages}{: C++ 17, Verilog, CUDA C++, C, Python, Java, Jac
+      \hfill
+     
+    }
+  \resumeSubHeadingListEnd
+\resumeSubHeadingListStart
+    \item{
+      \textbf{Technologies}{: Linux, Git, Bash, Windows, Amazon Web Services (AWS), CUDA, Microsoft Office}
+      \hfill
+
+    }
+  \resumeSubHeadingListEnd
+\resumeSubHeadingListStart
+    \item{
+      \textbf{Libraries and Tools}{: Node.js, React, SQL, OpenCV, Flask, Numpy, SQLite, Jinja2, Qiskit, FastAPI, LLMs, MCPs}
+      \hfill
+
+    }
+  \resumeSubHeadingListEnd
+  \resumeSubHeadingListStart
+    \item{
+      \textbf{Organizations and Leadership}{: \underbar{CSE 583 Fall 2026 Optimization Champ}, Jaseci Labs, MFly, WolvSec, Grandmaster LoL}
+      \hfill
+
+    }
+  \resumeSubHeadingListEnd
+%-------------------------------------------
+\end{document}% 
